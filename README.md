@@ -1,6 +1,6 @@
 # Smart Job Application Tracker
 
-A full-stack web application that helps users manage and track their job applications in one place.
+A full-stack MERN application that helps users manage and track their job applications in one place.
 
 ## Features
 
@@ -10,7 +10,7 @@ A full-stack web application that helps users manage and track their job applica
 - Track application statuses such as Applied and Interview.
 - Dashboard with job application statistics.
 - MongoDB database integration.
-- Responsive React frontend.
+- React-based frontend with a user-friendly interface.
 
 ## Technology Stack
 
@@ -30,6 +30,15 @@ A full-stack web application that helps users manage and track their job applica
 - Mongoose
 - JSON Web Tokens (JWT)
 
+## Project Architecture
+
+The application follows a client-server architecture.
+
+1. **Frontend:** React provides the user interface and communicates with backend APIs using Axios.
+2. **Backend:** Node.js and Express.js handle API requests, authentication, validation, and application logic.
+3. **Database:** MongoDB stores user accounts and job application records.
+4. **Authentication:** JWT-based authentication protects application-related API operations.
+
 ## Project Structure
 
 ```text
@@ -44,6 +53,10 @@ frigga-cloud-job-tracker/
 ├── frontend/
 │   ├── src/
 │   └── package.json
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   └── job-applications.png
 ├── CODE0_USAGE.md
 ├── .gitignore
 └── README.md
@@ -126,12 +139,28 @@ http://localhost:5000
 
 Protected job endpoints require authentication.
 
+## Application Screenshots
+
+### Login Page
+
+![Login Page](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Job Applications
+
+![Job Applications](screenshots/job-applications.png)
+
 ## Testing and Verification
 
 The following checks were completed during development:
 
 - User registration and login.
 - Job application creation, editing, and deletion.
+- Backend startup and MongoDB connection.
+- Backend health endpoint verification.
 - Frontend ESLint checks.
 - Frontend production build.
 - Local production preview.
@@ -144,15 +173,26 @@ npm run lint
 npm run build
 ```
 
-## Code0 Usage
+## Known Limitations
 
-Code0 supported three development activities:
+- Additional backend automated test coverage is still needed.
+- Authentication rate limiting and stricter input validation have been identified as potential improvements.
+- Production deployment configuration needs further hardening.
+- The application has been verified locally; production hosting is not documented as a completed deployment.
+
+## Code0 Usage and AI Development Experience
+
+Code0 VS Code Extension was used during development to support code understanding, security reviews, frontend analysis, and testing preparation.
+
+Three development activities were completed:
 
 1. Backend security and code-quality review.
 2. Frontend code-quality review.
 3. Prioritized testing plan generation.
 
-See [CODE0_USAGE.md](CODE0_USAGE.md) for details, findings, and verification notes.
+The findings were independently reviewed against the application source code. The identified recommendations were not all implemented, and the proposed testing plan was not represented as a fully executed test suite.
+
+See [CODE0_USAGE.md](CODE0_USAGE.md) for the detailed activities, findings, independent verification, and outcomes.
 
 ## Repository
 
