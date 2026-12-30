@@ -81,7 +81,17 @@ JWT_SECRET=your_secure_secret
 
 Use your own secure JWT secret. Do not commit `.env` files.
 
-Start the backend using the appropriate start script defined in `backend/package.json`.
+Start the backend in development mode:
+
+```bash
+npm run dev
+```
+
+For production:
+
+```bash
+npm start
+```
 
 ### 3. Frontend setup
 
